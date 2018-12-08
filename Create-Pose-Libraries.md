@@ -4,8 +4,8 @@ This page is intended to help you create pose libraries for later use in animati
 
 1.  Go to the pose library thumbnails panel in the properties window, with a rig selected in pose mode (see the instructions under the As a user section for more help finding this panel).
 2.  Under the thumbnail viewer, create a new library by pressing the according button.
-    1.  If there are no libraries in the blend file already, then you will see this interface - press the create library button.
-    2.  If there are existing libraries, then you will see the name of a selected library. Click the small + item next to the x to create a new library.
+    * If there are no libraries in the blend file already, then you will see this interface - press the create library button.
+    * If there are existing libraries, then you will see the name of a selected library. Click the small + item next to the x to create a new library.
 3.  Rename the added library to the convention of: PLB-{charname}{libname}.
     * Charname is the name which matches the rig/armature object, which should also match the character name.
     * Libname can be any text, though preferably begins with a dash or space or underscore to separate from the character name.
