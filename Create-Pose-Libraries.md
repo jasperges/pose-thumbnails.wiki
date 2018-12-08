@@ -20,9 +20,9 @@ This page is intended to help you create pose libraries for later use in animati
 ## Add poses to a pose library
 
 1.  Select all the bones you want to apply for the pose (including even bones that you explicitly would want to stay or move back to the "rest" state).
-    1.  Don't over select! If you only want the pose to update the hip and torso, only select those bones at this stage; selecting more bones would also save the position of other bones which might not be desirable.
-    2.  Further examples: a mouth shape library likely would only have mouth bones selected.
-    3.  Best practice may include leveraging bone selection sets to consistently select bones, or using a consistent set of armature layers and selecting all bones in that layer before adding new poses.
+    * Don't over select! If you only want the pose to update the hip and torso, only select those bones at this stage; selecting more bones would also save the position of other bones which might not be desirable.
+    * Further examples: a mouth shape library likely would only have mouth bones selected.
+    * Best practice may include leveraging bone selection sets to consistently select bones, or using a consistent set of armature layers and selecting all bones in that layer before adding new poses.
 2.  Press the + icon next to the UI list (not to be confused with the button which adds a new pose library, slightly above). In that popup, select the Add New.
 
     ![][add-pose]
@@ -35,14 +35,14 @@ This page is intended to help you create pose libraries for later use in animati
 Quick overview: You can add any image to a single pose, it does not even need to be square, but for best practice it is recommended that images are not larger than say 256x256 or 512x512 as larger images will be slower to load (you wait longer before the previews appear), and non-square images will simply appear smaller and letterboxed. Outlined below are "best practices" on how to create these thumbnails in a consistent and relatively quick way.
 
 1.  You should set up one camera that will be static for all thumbnails for a single pose library. This ensures they are all aligned the same way and easy to see the differences between individual poses.
-    1.  Make the position show off the library! E.g. if it's a library that changes body poses like hands feet and torso, have the whole character in frame; if it's just for facial expressions, have the face take up the full frame of the camera.
-    2.  If you've already created all the poses before this point (recommended), quickly cycle through applying these poses so that you can see they all fit nicely in the camera frame you've setup.
-    3.  If the pose library covers a small subset of the rig like just the hands or face, be sure to reset the positions of all other bones back to rest before starting (e.g., don't position the camera on the hand if the arm and torso are positioned in a way that is random because of whatever last pose was applied to those bones, as it would be hard to re-position the hand back there if you needed to update or add new thumbnails later).
+    * Make the position show off the library! E.g. if it's a library that changes body poses like hands feet and torso, have the whole character in frame; if it's just for facial expressions, have the face take up the full frame of the camera.
+    * If you've already created all the poses before this point (recommended), quickly cycle through applying these poses so that you can see they all fit nicely in the camera frame you've setup.
+    * If the pose library covers a small subset of the rig like just the hands or face, be sure to reset the positions of all other bones back to rest before starting (e.g., don't position the camera on the hand if the arm and torso are positioned in a way that is random because of whatever last pose was applied to those bones, as it would be hard to re-position the hand back there if you needed to update or add new thumbnails later).
 2.  Set the resolution to 256x256 or 512x512 in the render tab.
 3.  Completely reset the pose of the rig to it's default, across all armature layers.
-4.  Select ALL the bones for the character (unhide all layers), and apply the existing pose in question.
-    1.  This may reveal "mistakes" in the saved poses, e.g. if you created a face library, but then you found you were also saving the position of an arm or the neck in each pose. If that happens, it'd be best to apply the pose, delete it from the UI list (click the minus sign), and then re-add with the minimal relevant selection (ie don't have the neck and arm selected, just all of the face bones or all the bones adjusted by any of the poses in that pose library).
-    2.  But, when applying the pose to show for the render, you SHOULD select all bones so that you know for sure that all changes of the pose are accurately represented in the thumbnail to be created.
+4.  Select **all** the bones for the character (un-hide all layers), and apply the existing pose in question.
+    * This may reveal "mistakes" in the saved poses, e.g. if you created a face library, but then you found you were also saving the position of an arm or the neck in each pose. If that happens, it'd be best to apply the pose, delete it from the UI list (click the minus sign), and then re-add with the minimal relevant selection (i.e. don't have the neck and arm selected, just all of the face bones or all the bones adjusted by any of the poses in that pose library).
+    * But, when applying the pose to show for the render, you **should** select all bones so that you know for sure that all changes of the pose are accurately represented in the thumbnail to be created.
 5.  Change the viewport settings to "render" mode in the n-tab of the 3D view, this gets rid of things like relationship lines and highlight outlines which are not useful for these thumbnail renders. Consider going into textured view if not too distracting or beneficial to show off the pose.
 6.  Now click the openGL render viewport (camera) button. Technically you can use a normal full render, but openGL is faster and will be closer to what the artists using the library will see in real time anyways.
 
