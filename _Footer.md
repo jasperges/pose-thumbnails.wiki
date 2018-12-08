@@ -1,0 +1,1 @@
+The Pose Thumbnails add-on is brought to you by: [Jasper M. van Nieuwenhuizen](https://github.com/jasperges), [Sybren A. Stüvel](https://github.com/sybrenstuvel) & [Patrick W. Crawford](https://github.com/TheDuckCow)
